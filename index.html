@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/mesa.png"><title>Natal à mesa • Mesa Potiguar</title>
+<link rel="stylesheet" href="styles.css?v=detalhes10">
+<header><strong class="marca"><img src="assets/mesa.png" alt="">Mesa Potiguar</strong><small>PROJETO NÃO OFICIAL</small><a href="#lista">Minha ceia ↗</a></header>
+<main>
+<p>NATAL, RN　 ✴　 ESPECIAL DE FIM DE ANO</p>
+<h1>Natal <i>à mesa</i></h1>
+<section aria-label="Galeria de Natal"></section>
+<nav><button aria-label="Anterior">←</button><span aria-live="polite"></span><button aria-label="Próxima">→</button><button id="play">Pausar</button></nav>
+</main>
+<div class="story">
+  <div class="scene">
+    <img src="assets/sobremesa-natal.webp" alt="Pudim de tapioca e rabanadas na mesa de Natal">
+    <div class="words">
+      <small>DOCES MOMENTOS</small>
+      <h2>Mais uma<br><i>fatia?</i></h2>
+      <p>Sirva o pudim de tapioca bem gelado e deixe as rabanadas quentinhas para a última hora.</p>
+      <button class="special" onclick="document.getElementById('recipe').showModal()">Ver receita de pudim ↗</button> <a href="#lista">Calcular a sobremesa ↓</a>
+    </div>
+  </div>
+  <div class="scene gift">
+    <img src="assets/presente-natal.webp" alt="Cesta com doces, mel, castanhas e laço vermelho">
+    <div class="words">
+      <small>PARA PRESENTEAR</small>
+      <h2>Lembrei<br><i>de você.</i></h2>
+      <p>Junte castanhas, mel de engenho e um doce de caju. Feche a cesta com uma fita e um bilhete escrito à mão.</p><button class="special" onclick="document.getElementById('note').showModal()">Escrever bilhete ✎</button>
+    </div>
+  </div>
+</div>
+<dialog id="recipe">
+<form method="dialog"><button aria-label="Fechar">×</button></form>
+<small>DOCES MOMENTOS · 6 PORÇÕES</small>
+<h2>Pudim de <i>tapioca</i></h2>
+<p>Separe ½ xícara de tapioca granulada, 400 ml de leite, 200 ml de leite de coco, ½ lata de leite condensado e ¼ de xícara de coco ralado.</p>
+<p>Aqueça os leites até começar a ferver. Desligue o fogo, misture a tapioca e o coco e mexa a cada 5 minutos por 20 minutos. Distribua em seis taças e leve à geladeira por 4 horas. Sirva com mel de engenho.</p>
+</dialog>
+<dialog id="note">
+<form method="dialog"><button aria-label="Fechar">×</button></form>
+<small>PARA PRESENTEAR</small>
+<h2>Seu <i>bilhete</i></h2>
+<label>Para quem?<input id="recipient" maxlength="35" placeholder="Nome"></label>
+<label>Mensagem<textarea maxlength="240">Vi esses sabores e lembrei de você. Feliz Natal!</textarea></label>
+<button id="copyNote">Copiar bilhete</button>
+</dialog>
+<article id="lista">
+<div class="scene dinner"><img src="assets/hero-natal-campanha.webp" alt="Mesa posta para a ceia"></div>
+<div class="plan">
+<small>QUANTIDADES SUGERIDAS</small>
+<h2>Quem vem pra <i>ceia?</i></h2>
+<label>Pessoas <input type="number" min="1" max="100" value="6"></label>
+<div id="items"></div>
+</div></article>
+<footer><strong class="marca"><img src="assets/mesa.png" alt="">Mesa Potiguar</strong><br>Projeto não oficial da Mesa Potiguar<br><b>IDEIA, DESIGN E CÓDIGO POR MARCOS ABREU</b><br>Um conceito independente criado com curiosidade e carinho por Natal.<br>
+<a href="https://www.instagram.com/marcospaabreu/">@marcospaabreu</a> · <a href="https://www.instagram.com/supera_digital/">@supera_digital</a> · <a href="mailto:marcospaabreu@gmail.com">marcospaabreu@gmail.com</a></footer>
+<script src="app.js?v=detalhes10"></script></html>
+
+
+
+
+
+
+
+
+
+
